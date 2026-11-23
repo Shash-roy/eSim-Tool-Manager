@@ -1,0 +1,22 @@
+{
+    "tools": {
+        "kicad": {
+            "description": "Cross-platform Electronics Design Automation Suite",
+            "required_version": "7.0.0",
+            "version_cmd": "kicad-cli version",
+            "install_cmds": {
+                "Windows": "winget install -e --id KiCad.KiCad --version 7.0.0",
+                "Linux": "sudo add-apt-repository --yes ppa:kicad/kicad-7.0 && sudo apt update && sudo apt install -y kicad"
+            }
+        },
+        "ngspice": {
+            "description": "Mixed-level/Mixed-signal circuit simulator",
+            "required_version": "39",
+            "version_cmd": "ngspice --version",
+            "install_cmds": {
+                "Windows": "winget install -e --id Ngspice.Ngspice",
+                "Linux": "sudo apt-get update && sudo apt-get install -y ngspice"
+            }
+        }
+    }
+}
