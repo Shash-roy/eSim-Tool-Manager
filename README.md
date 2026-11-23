@@ -3,6 +3,9 @@
 A cross-platform Python CLI utility designed to automate the installation, version verification, and action logging of external EDA tools (such as **KiCad** and **Ngspice**) required by **eSim**.
 
 ---
+## Demo video
+
+[Watch demo video on youtube](https://youtu.be/0GylujaahHQ)
 
 ## Key Features
 
