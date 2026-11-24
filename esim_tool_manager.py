@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """
 eSim Automated Tool Manager (Prototype)
 Focuses on:
@@ -16,7 +16,7 @@ import subprocess
 REGISTRY_FILE = "tools_registry.json"
 LOG_FILE = "esim_manager.log"
 
-# Configure logging to file (for action history)
+
 logging.basicConfig(
     filename=LOG_FILE,
     level=logging.INFO,
@@ -61,7 +61,7 @@ class ToolManager:
         
         success, output = self._run_command(version_cmd, capture=True)
         if success and output:
-            # Return the first line of the version output cleanly
+            
             return output.splitlines()[0][:30]
         return "Not Installed"
 
